@@ -99,7 +99,7 @@ Filters can also be combined.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Pavithra-cmd-beep/task-management-system.git
 ```
 
 ```bash
